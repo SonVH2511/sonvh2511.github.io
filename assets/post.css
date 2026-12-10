@@ -686,8 +686,7 @@ pre {
   color: rgba(245, 247, 251, 0.9);
 }
 
-.toc-level-2 > .toc-link,
-.toc-level-3 > .toc-link {
+.toc-item:not(.toc-level-1) > .toc-link {
   font-size: 0.92rem;
 }
 

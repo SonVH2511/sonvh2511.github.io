@@ -562,7 +562,7 @@
         return function () {};
       }
 
-      const headings = Array.from(container.querySelectorAll("h2, h3, h4"));
+      const headings = Array.from(container.querySelectorAll("h2, h3, h4, h5, h6"));
       if (!headings.length) {
         if (tocTitleNode) {
           tocTitleNode.textContent = "Contents";
