@@ -158,9 +158,9 @@
     "blog4": {
       "slug": "blog4",
       "tag": "Blog",
-      "title": "REartex — From artex to REartex",
-      "summary": "Chia sẻ quá trình xây dựng REartex: harness hỗ trợ reverse engineering với Exploration Graph, Binary Topo và MCP.",
-      "description": "Từ artex đến REartex: tùy biến harness cho reverse engineering, kết nối agent qua MCP và những trải nghiệm thực tế.",
+      "title": "REartex sharing",
+      "summary": "harness hỗ trợ reverse engineering với Exploration Graph, Binary Topo và MCP.",
+      "description": "blog share quá trình bổ sung harness cho reverse engineering, kết nối agent qua MCP và những trải nghiệm thực tế.",
       "route": "/post/blog4/",
       "source": "https://github.com/SonVH2511/blog/blob/main/blog4.md",
       "background": "/assets/images/blog4_thumbnail.png",
