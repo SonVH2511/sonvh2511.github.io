@@ -39,7 +39,8 @@
       "description": "Sharing vo van linh tinh :v",
       "items": [
         "blog1",
-        "blog3"
+        "blog3",
+        "blog4"
       ]
     },
     "malware": {
@@ -152,6 +153,31 @@
       "candidates": [
         "https://raw.githubusercontent.com/SonVH2511/blog/main/blog3.md",
         "https://raw.githubusercontent.com/SonVH2511/blog/master/blog3.md"
+      ]
+    },
+    "blog4": {
+      "slug": "blog4",
+      "tag": "Blog",
+      "title": "REartex — From artex to REartex",
+      "summary": "Chia sẻ quá trình xây dựng REartex: harness hỗ trợ reverse engineering với Exploration Graph, Binary Topo và MCP.",
+      "description": "Từ artex đến REartex: tùy biến harness cho reverse engineering, kết nối agent qua MCP và những trải nghiệm thực tế.",
+      "route": "/post/blog4/",
+      "source": "https://github.com/SonVH2511/blog/blob/main/blog4.md",
+      "background": "/assets/images/blog4_thumbnail.png",
+      "cover": "/assets/images/blog4_thumbnail.png",
+      "publishedAt": "2026-12-10",
+      "updatedAt": "2026-12-10",
+      "wordCount": 1725,
+      "readingTime": "8 min",
+      "tags": [
+        "Blog",
+        "Reverse",
+        "REartex",
+        "AI",
+        "MCP"
+      ],
+      "candidates": [
+        "https://raw.githubusercontent.com/SonVH2511/blog/main/blog4.md"
       ]
     },
     "cscv2025": {
